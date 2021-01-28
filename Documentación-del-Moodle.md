@@ -5,3 +5,12 @@
 ### -La versión de Moodle 2.7 o superior
 ### -Tener Windows 10 64 bits
 ### -Tener 1GB de RAM
+
+# **Instalación**
+
+
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura.JPG"
+width="60%" height="60%"
+</p>
