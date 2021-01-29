@@ -19,7 +19,7 @@ Para continuar con la instalación del Moodle, es necesario tener la aplicación
 width="60%" height="60%"
 </p>
 
-
+El siguiente paso es descomprimir el archivo que hemos descargado en la página oficial de Moodle, y la guardaremos en la carpeta de XAMPP, dentro del directorio llamado "htdocs".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura3.JPG"
 width="60%" height="60%"
