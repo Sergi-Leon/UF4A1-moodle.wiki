@@ -13,7 +13,7 @@ Para comenzar con la instalación del Moodle en local primero descargaremos el a
 width="60%" height="60%"
 </p>
 
-
+Para continuar con la instalación del Moodle, es necesario tener la aplicación llamada "XAMPP". En el caso que no sepas como instalar la aplicación XAMPP, en mi perfil de GitHub tengo un repositorio donde explica la instalación de dicha aplicación.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura2.JPG"
 width="60%" height="60%"
