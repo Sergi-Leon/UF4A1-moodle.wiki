@@ -9,7 +9,7 @@
 # **Instalación**
 Para comenzar con la instalación del Moodle en local primero descargaremos el archivo del Moodle en local desde su página web oficial. Adjunto el link donde encontraréis dicho archivo que hay que descargar, en nuestro caso es la versión 3.10.1 (https://download.moodle.org/).
 <p align="center">
-<img src="https://github.com/Sergi-Leon/UF3A4-wordpress/blob/main/Captura.JPG"
+<img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura.JPG"
 width="60%" height="60%"
 </p>
 
