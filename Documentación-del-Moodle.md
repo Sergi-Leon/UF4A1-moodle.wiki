@@ -109,7 +109,7 @@ Después de modificar dichos parámetros, reiniciaremos el servicio Apache. Para
 width="60%" height="60%"
 </p>
 
-
+Cuando se haya reiniciado el servicio, volveremos donde la instalación del Moodle. Como podemos observar ya se ha solucionado el problema y lo siguiente que tenemos que hacer es hacer click en "Continuar".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura17.JPG"
 width="60%" height="60%"
