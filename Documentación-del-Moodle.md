@@ -25,7 +25,7 @@ El siguiente paso es descomprimir el archivo que hemos descargado en la página 
 width="60%" height="60%"
 </p>
 
-
+Luego tendrás que ejecutar la aplicación XAMPP e instalar el servicio de MySQL y el servicio de Apache. Una vez instalados, ejecutaremos dichos servicios y escribiremos en el navegador "localhost".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura4.JPG"
 width="60%" height="60%"
