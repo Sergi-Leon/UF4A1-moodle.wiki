@@ -132,3 +132,21 @@ width="60%" height="60%"
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura21.JPG"
 width="60%" height="60%"
 </p>
+
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura22.JPG"
+width="60%" height="60%"
+</p>
+
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura23.JPG"
+width="60%" height="60%"
+</p>
+
+
+<p align="center">
+<img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura24.JPG"
+width="60%" height="60%"
+</p>
