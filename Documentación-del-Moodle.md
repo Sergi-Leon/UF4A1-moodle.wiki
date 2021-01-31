@@ -97,7 +97,7 @@ Debajo del bloque "intl" también tendremos que escribir más abajo del parámet
 width="60%" height="60%"
 </p>
 
-
+Finalmente buscaremos el parámetro "extension=intl" y lo descomentaremos. Antes de salirnos del archivo, guardaremos los cambios realizados.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura15.JPG"
 width="60%" height="60%"
