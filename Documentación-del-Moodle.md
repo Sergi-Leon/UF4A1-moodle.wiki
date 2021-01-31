@@ -76,6 +76,8 @@ A continuación nos mostrará todos los fallos que tenemos actualmente durante l
 width="60%" height="60%"
 </p>
 
+Primero nos dirigiremos a la ruta "\XAMPP\php" en el explorador de archivos y seguidamente abriremos el archivo "php.ini" con un editor de texto. Una vez dentro del archivo, buscaremos "extension=php_intl.dll" y lo descomentaremos.
+**En el caso que no aparezca este parámetro, lo escribiremos a mano.**
 
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura12.JPG"
