@@ -70,7 +70,7 @@ En el siguiente paso nos pide nuestra confirmación sobre los términos de uso d
 width="60%" height="60%"
 </p>
 
-
+A continuación nos mostrará todos los fallos que tenemos actualmente durante la instalación del Moodle. En mi caso tengo únicamente un fallo. A continuación explicaré como solucionarlo.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura11.JPG"
 width="60%" height="60%"
