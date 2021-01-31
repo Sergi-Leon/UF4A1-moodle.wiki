@@ -46,7 +46,7 @@ Una vez hecha la base de datos para la instalación del Moodle, buscaremos en el
 width="60%" height="60%"
 </p>
 
-En el siguiente paso nos pedirá indicar donde tenemos instalada la base de datos. En mi caso es en "D: \ SMX 2 \ XAMPP \ mysql \ data \ moodle_sergi"
+En el siguiente paso nos pedirá indicar donde tenemos instalada la base de datos. En mi caso es en "D: \ SMX 2 \ XAMPP \ mysql \ data \ moodle_sergi".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura7.JPG"
 width="60%" height="60%"
