@@ -85,7 +85,7 @@ Primero nos dirigiremos a la ruta "\XAMPP\php" en el explorador de archivos y se
 width="60%" height="60%"
 </p>
 
-
+El siguiente paso es ir debajo del bloque "intl" y escribir el parámetro "intl.default_locale = en_utf8".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura13.JPG"
 width="60%" height="60%"
