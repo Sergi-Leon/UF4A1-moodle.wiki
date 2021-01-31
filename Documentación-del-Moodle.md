@@ -121,7 +121,7 @@ Como podemos observar ya ha empezado la instalación  de todos los paquetes y co
 width="60%" height="60%"
 </p>
 
-
+Cuando se haya acabado dicha instalación, haremos click en "Continuar" para seguir con la instalación del Moodle.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura19.JPG"
 width="60%" height="60%"
