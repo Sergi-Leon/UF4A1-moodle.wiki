@@ -32,6 +32,7 @@ width="60%" height="60%"
 </p>
 
 Una vez se nos haya abierto el "localhost" en el navegador, haremos una base de datos MySQL para la instalación de Moodle. Para crear la base de datos nos dirigiremos a "Bases de datos", haremos click en "Nueva" e introduciremos un nombre para la sabes de datos (en mi caso es moodle_sergi).
+
 **Importante: La base de datos tiene que tener el mismo nombre que la carpeta del moodle que hay dentro de la carpeta llamada "htdocs".**
 
 <p align="center">
