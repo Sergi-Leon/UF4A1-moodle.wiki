@@ -52,13 +52,13 @@ En el siguiente paso nos pedirá indicar donde tenemos instalada la base de dato
 width="60%" height="60%"
 </p>
 
-A continuación nos dice que tipo de base de datos estamos usando. En mi caso es "MariaDB nativo".
+A continuación nos pide que tipo de base de datos estamos usando. En mi caso es "MariaDB nativo".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura8.JPG"
 width="60%" height="60%"
 </p>
 
-
+Ahora nos pide unos datos para que tanto el Moodle como la base de datos estén vinculados. En "servidor de la base de datos" ponemos "localhost", en "Nombre de la base de datos" escribimos el nombre que hemos asociado a nuestra base de datos (en nuestro caso es moodle_sergi), en "Usuario de la base de datos" ponemos "root", y lo que falta lo dejamos por defecto.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura9.JPG"
 width="60%" height="60%"
