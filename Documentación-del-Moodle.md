@@ -91,7 +91,7 @@ El siguiente paso es ir debajo del bloque "intl" y escribir el parámetro "intl.
 width="60%" height="60%"
 </p>
 
-
+Debajo del bloque "intl" también tendremos que escribir más abajo del parámetro anterior, otro parámetro llamado "intl.error_level = E_WARNING".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura14.JPG"
 width="60%" height="60%"
