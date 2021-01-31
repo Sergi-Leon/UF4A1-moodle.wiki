@@ -40,7 +40,7 @@ Una vez se nos haya abierto el "localhost" en el navegador, haremos una base de 
 width="60%" height="60%"
 </p>
 
-
+Una vez hecha la base de datos para la instalación del Moodle, buscaremos en el navegador "localhost/moodle_sergi" y nos redirigirá a la instalación del Moodle. Lo primero que nos piden es seleccionar el idioma en el que queremos instalar el Moodle.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura6.JPG"
 width="60%" height="60%"
