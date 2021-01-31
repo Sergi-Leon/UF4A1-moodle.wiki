@@ -103,7 +103,7 @@ Finalmente buscaremos el parámetro "extension=intl" y lo descomentaremos. Antes
 width="60%" height="60%"
 </p>
 
-
+Después de modificar dichos parámetros, reiniciaremos el servicio Apache. Para reiniciarlo deberemos hacer click en "Stop" y luego haremos click en "Start".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura16.JPG"
 width="60%" height="60%"
