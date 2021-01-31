@@ -115,7 +115,7 @@ Cuando se haya reiniciado el servicio, volveremos donde la instalación del Mood
 width="60%" height="60%"
 </p>
 
-
+Como podemos observar ya ha empezado la instalación  de todos los paquetes y configuraciones del Moodle.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura18.JPG"
 width="60%" height="60%"
