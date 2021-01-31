@@ -64,7 +64,7 @@ Ahora nos pide unos datos para que tanto el Moodle como la base de datos estén 
 width="60%" height="60%"
 </p>
 
-
+En el siguiente paso nos pide nuestra confirmación sobre los términos de uso de la aplicación Moodle.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura10.JPG"
 width="60%" height="60%"
