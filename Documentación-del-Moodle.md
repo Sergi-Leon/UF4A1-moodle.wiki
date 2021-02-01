@@ -139,7 +139,7 @@ El siguiente paso es iniciar sesión en el Moodle. En mi caso en vez de salirme 
 width="60%" height="60%"
 </p>
 
-
+El siguiente paso es ir a un navegador y escribir "localhost/moodle_sergi/login/index.php" e introduciremos nuestras credenciales para iniciar sesión.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura22.JPG"
 width="60%" height="60%"
