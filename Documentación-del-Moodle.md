@@ -145,13 +145,13 @@ El siguiente paso es ir a un navegador y escribir "localhost/moodle_sergi/login/
 width="60%" height="60%"
 </p>
 
-
+A continuación nos pide como nombrar nuestro Moodle (en mi caso lo nombré "Moodle SMX2 MP08").
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura23.JPG"
 width="60%" height="60%"
 </p>
 
-
+Y finalmente tendremos nuestro Moodle instalado, configurado y listo para utilizarlo.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura24.JPG"
 width="60%" height="60%"
