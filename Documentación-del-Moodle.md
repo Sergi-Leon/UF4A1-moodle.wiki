@@ -133,7 +133,7 @@ A continuación nos piden unos datos personales, algunos son obligatorios y algu
 width="60%" height="60%"
 </p>
 
-
+El siguiente paso es iniciar sesión en el Moodle. En mi caso en vez de salirme la pantalla para iniciar sesión, me salió una pantalla en blanco. Para solucionar esto nos dirigiremos a la ruta "XAMPP \ htdocs \ moodle_sergi \ admin \ index.php" con el explorador de archivos, y abriremos el archivo "index.php". Luego nos dirigiremos a la línea 731 y en la parte izquierda de la línea pondremos "//". Guardamos los cambios realizados y cerramos el archivo.
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura21.JPG"
 width="60%" height="60%"
