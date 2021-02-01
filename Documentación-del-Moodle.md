@@ -127,7 +127,7 @@ Cuando se haya acabado dicha instalación, haremos click en "Continuar" para seg
 width="60%" height="60%"
 </p>
 
-A continuación nos piden unos datos personales, algunos son obligatorios y algunos son opcionales (en mi caso he rellenado los obligatorios".
+A continuación nos piden unos datos personales, algunos son obligatorios y algunos son opcionales (en mi caso he rellenado los obligatorios". Cuando hayamos introducido dichos datos, haremos click en "Actualizar información personal".
 <p align="center">
 <img src="https://github.com/Sergi-Leon/UF4A1-moodle/blob/main/Captura20.JPG"
 width="60%" height="60%"
